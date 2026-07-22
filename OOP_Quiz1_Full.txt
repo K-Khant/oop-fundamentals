@@ -1,0 +1,66 @@
+OOP Quiz #1 - Object and Class
+Student: WIN KHANT
+================================
+
+Q2. Which programming style focuses on breaking down tasks into smaller chunks called functions, subroutines, or procedures, following a top-down approach?
+A) Object-Oriented Programming
+B) Procedural Programming  ✅
+C) Bottom-Up Programming
+D) Event-Driven Programming
+
+Q3. To be classified as an Object-Oriented Programming language, which three main pillars must it possess?
+A) Encapsulation, Inheritance, and Polymorphism  ✅
+B) Selection, Loops, and Arrays
+C) Functions, Subroutines, and Modules
+D) Identity, State, and Behavior
+
+Q4. In Object-Oriented Programming, what constitutes the "state" of an object?
+A) The set of methods defined for the object
+B) Its unique identity in the real world
+C) A set of data fields (properties) and their current values  ✅
+D) The constructors used to initialize it
+
+Q5. What is the primary purpose of a "Constructor" in a Java class?
+A) To define the behaviors of an object
+B) To perform mathematical calculations within a method
+C) To construct and initialize objects from the class  ✅
+D) To act as a static method for global data access
+
+Q6. Which of the following is true regarding Java constructors?
+A) They have the same name as the class and no return type  ✅
+B) They must always include at least one parameter
+C) They are invoked using the static keyword
+D) They are used to delete objects from memory
+
+Q7. What happens if a class is defined without any explicit constructors?
+A) A compile error occurs
+B) The class cannot be used to create objects
+C) A "default constructor" with no arguments and an empty body is provided automatically  ✅
+D) Java automatically creates a constructor with parameters for all data fields
+
+Q8. How do you access a non-static data field or invoke a non-static method of an object?
+A) Using ClassName.methodName()
+B) Using objectRefVar.data or objectRefVar.methodName()  ✅
+C) By declaring a new static variable
+D) Using the new operator followed by the method name
+
+Q9. What are the default values assigned by Java to data fields of numeric and boolean types, respectively?
+A) null and true
+B) 0 and false  ✅
+C) 1 and true
+D) No default values are assigned to data fields
+
+Q10. When an object is no longer referenced by any variable, what happens to the memory it occupied?
+A) It remains occupied until the computer restarts
+B) The programmer must manually delete it using a delete command
+C) It is automatically collected by the Java Virtual Machine (JVM) through garbage collection  ✅
+D) It is moved to the backing store for later use
+
+Q11. What is the difference between a primitive type variable and an object type variable in terms of what they store?
+A) Primitive variables store references; object variables store values
+B) Both store the actual data values directly
+C) A primitive variable stores the actual value; an object variable stores a reference to where the object is located  ✅
+D) Object variables can only be used inside static methods
+
+================================
+Total Score: 10/10
